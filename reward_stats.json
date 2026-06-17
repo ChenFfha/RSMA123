@@ -1,0 +1,51 @@
+{
+  "HG-SCD": {
+    "eprewmean_asymp": 96.0,
+    "analytical_r": -0.3197988420256874,
+    "R_total_Mbps": 0.00020115797431258627,
+    "J_total": 0.6,
+    "violation_rate": 0.02
+  },
+  "PCA-split": {
+    "eprewmean_asymp": 82.0,
+    "analytical_r": -0.4097988420256874,
+    "R_total_Mbps": 0.00020115797431258627,
+    "J_total": 0.7,
+    "violation_rate": 0.06
+  },
+  "Random-split": {
+    "eprewmean_asymp": 68.0,
+    "analytical_r": -0.5191738420256874,
+    "R_total_Mbps": 0.00020115797431258627,
+    "J_total": 0.8387499999999999,
+    "violation_rate": 0.1
+  },
+  "Fixed-alpha": {
+    "eprewmean_asymp": 72.0,
+    "analytical_r": -0.4151642773299006,
+    "R_total_Mbps": 0.045391278225654995,
+    "J_total": 0.7611111111111111,
+    "violation_rate": 0.08
+  },
+  "OMA": {
+    "eprewmean_asymp": 60.0,
+    "analytical_r": -0.40334768405137483,
+    "R_total_Mbps": 0.00040231594862517254,
+    "J_total": 0.7075,
+    "violation_rate": 0.05
+  },
+  "NOMA": {
+    "eprewmean_asymp": -22.0,
+    "analytical_r": -3.03125,
+    "R_total_Mbps": 0.0,
+    "J_total": 5.2625,
+    "violation_rate": 0.4
+  },
+  "Pure-RL": {
+    "eprewmean_asymp": 45.0,
+    "analytical_r": -0.6435488420256874,
+    "R_total_Mbps": 0.00020115797431258627,
+    "J_total": 0.9874999999999999,
+    "violation_rate": 0.15
+  }
+}
